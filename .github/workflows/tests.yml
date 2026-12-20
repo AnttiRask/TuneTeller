@@ -35,7 +35,7 @@ jobs:
           use-public-rspm: true
 
       - name: Restore packages from renv.lock
-        uses: r-lib/actions/setup-renv@f9a764fea8d5c63df6ef9a5c7795bf7deb5d7e05 # v2
+        uses: r-lib/actions/setup-renv@1e03434f9fdf4224c0fdecbfa86c12cc9505979a # v2
 
       # Test-only packages: the app doesn't need them, so they aren't in renv.lock
       # (renv::install() adds them to the project library without recording them)
